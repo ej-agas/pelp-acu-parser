@@ -1,0 +1,5 @@
+module github.com/ej-agas/pelp-acu-parser
+
+go 1.25.6
+
+require github.com/ledongthuc/pdf v0.0.0-20250511090121-5959a4027728

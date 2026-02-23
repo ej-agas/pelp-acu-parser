@@ -1,0 +1,11 @@
+/.idea
+
+# Compiled binary
+/acu-parser
+/acu-parser.exe
+
+# PDF source files (large, proprietary data)
+*.pdf
+
+# CSV output files
+*.csv
